@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Abilities: Make Boost's abilities available to AI agents by default. Return false from the jetpack_wp_abilities_enabled filter to turn them off.
+- Abilities: write ability and schema descriptions as plain English for agents, and keep only labels translated.
 - Admin shell: Declare the page title and subtitle shown while the dashboard opens, when the admin shell flag is on.
 - Admin shell: Record one page view, not two, when the shell reopens Boost at another page.
 - Admin shell: Record the page view again when the shell shows the Boost page again.
