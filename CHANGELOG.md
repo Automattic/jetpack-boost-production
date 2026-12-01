@@ -40,6 +40,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Explain why a Jetpack Pro license can't be activated on a site.
 - My Jetpack: Fix the Learn more, Manage and Connect buttons on recommendation cards, which did nothing.
 - My Jetpack: Show the manual-install notice and disable the install buttons on product pricing pages when the site cannot install plugins.
+- Optimize LCP Images: Avoid re-analyzing cornerstone pages when the editor first loads for a theme.
 - Page Cache: Fix the Exceptions examples popover not closing with Escape or a click outside it.
 - Page Cache: Stop caching when disabled with WP-CLI and report deactivation failures.
 - Safe Mode: Show the WordPress.com address correctly instead of reversed after Safe Mode checks the connection again.
