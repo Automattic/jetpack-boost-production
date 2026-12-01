@@ -30,7 +30,7 @@
 		"automattic/jetpack-schema": "^0.3.2",
 		"automattic/jetpack-status": "^7.1.2",
 		"automattic/jetpack-sync": "^5.7.2",
-		"automattic/jetpack-wp-abilities": "^0.3.1",
+		"automattic/jetpack-wp-abilities": "^0.3.2-alpha",
 		"automattic/jetpack-wp-build-polyfills": "^0.8.1",
 		"automattic/jetpack-wp-js-data-sync": "^0.7.3",
 		"ext-json": "*",
