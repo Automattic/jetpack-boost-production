@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [4.10.1-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Fixed
+- Page Cache: Rebuild the cache when a template, template part, or Global Styles post is permanently deleted.
+- Page Cache: Stop rebuilding the whole cache the first time the block editor opens for a theme.
+
 ## [4.10.0-beta] - 2026-12-01
 ### Added
 - Add a Defer Web Fonts module that loads theme fonts after the rest of the page, so text and images appear sooner. [#55352]
@@ -1177,6 +1185,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - First public alpha release
 
+[4.10.1-alpha]: https://github.com/Automattic/jetpack-boost-production/compare/4.10.0-beta...4.10.1-alpha
 [4.10.0-beta]: https://github.com/Automattic/jetpack-boost-production/compare/4.9.0...4.10.0-beta
 [4.9.0]: https://github.com/Automattic/jetpack-boost-production/compare/4.8.2...4.9.0
 [4.8.2]: https://github.com/Automattic/jetpack-boost-production/compare/4.8.1...4.8.2
