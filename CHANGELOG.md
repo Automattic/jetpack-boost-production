@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Changed
+- Update package dependencies.
+
 ### Fixed
 - Page Cache: Rebuild the cache when a template, template part, or Global Styles post is permanently deleted.
 - Page Cache: Stop rebuilding the whole cache the first time the block editor opens for a theme.
