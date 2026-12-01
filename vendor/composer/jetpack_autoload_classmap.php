@@ -1814,6 +1814,10 @@ return array(
 		'version' => '4.10.0.0-alpha',
 		'path'    => $baseDir . '/tests/php/lib/Debug_Test.php'
 	),
+	'Automattic\\Jetpack_Boost\\Tests\\Lib\\Environment_Change_Detector_Test' => array(
+		'version' => '4.10.0.0-alpha',
+		'path'    => $baseDir . '/tests/php/lib/Environment_Change_Detector_Test.php'
+	),
 	'Automattic\\Jetpack_Boost\\Tests\\Lib\\Js_Structure_Scanner_Test' => array(
 		'version' => '4.10.0.0-alpha',
 		'path'    => $baseDir . '/tests/php/lib/Js_Structure_Scanner_Test.php'
