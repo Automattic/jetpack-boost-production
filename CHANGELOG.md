@@ -18,6 +18,8 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Say a firewall or security plugin may be blocking the connect request when it answers with its own page, instead of suggesting to deactivate plugins.
 - Page Cache: Rebuild the cache when a template, template part, or Global Styles post is permanently deleted.
 - Page Cache: Stop rebuilding the whole cache the first time the block editor opens for a theme.
+- Safe Mode: Check again whether the site still needs Safe Mode when an admin reopens it from the admin bar, and don't treat a later Safe Mode as already confirmed after an earlier one ended.
+- Safe Mode: Don't end Safe Mode during a WP-CLI run that can't tell the site's address, on sites that build their address from the requested host name.
 
 ## [4.10.0-beta] - 2026-12-01
 ### Added
