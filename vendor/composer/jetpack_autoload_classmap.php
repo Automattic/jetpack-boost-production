@@ -1886,6 +1886,10 @@ return array(
 		'version' => '4.10.1.0-alpha',
 		'path'    => $baseDir . '/tests/php/modules/Module_Test.php'
 	),
+	'Automattic\\Jetpack_Boost\\Tests\\Modules\\Optimizations\\Cloud_CSS\\Cloud_CSS_Test' => array(
+		'version' => '4.10.1.0-alpha',
+		'path'    => $baseDir . '/tests/php/modules/optimizations/cloud-css/Cloud_CSS_Test.php'
+	),
 	'Automattic\\Jetpack_Boost\\Tests\\Modules\\Optimizations\\Critical_CSS\\CSS_Proxy_Test' => array(
 		'version' => '4.10.1.0-alpha',
 		'path'    => $baseDir . '/tests/php/modules/optimizations/critical-css/CSS_Proxy_Test.php'
