@@ -67,7 +67,7 @@ class Environment_Change_Detector {
 	/**
 	 * Whether a save restyles every page: a published template, Global Styles or Additional CSS.
 	 *
-	 * @since 4.10.1-alpha
+	 * @since 4.11.0-alpha
 	 * @param \WP_Post $post   The saved post.
 	 * @param bool     $update Whether this is an existing post being updated.
 	 * @return bool

@@ -202,7 +202,7 @@ class Cloud_CSS implements Feature, Has_Activate, Has_Always_Available_Endpoints
 	/**
 	 * Schedule a regeneration of every provider after a template or site-wide style is saved.
 	 *
-	 * @since 4.10.1-alpha
+	 * @since 4.11.0-alpha
 	 *
 	 * @param int      $post_id The ID of the saved post.
 	 * @param \WP_Post $post    The saved post.
@@ -222,7 +222,7 @@ class Cloud_CSS implements Feature, Has_Activate, Has_Always_Available_Endpoints
 	/**
 	 * Regenerate every provider, serving the current Cloud CSS until the new one arrives.
 	 *
-	 * @since 4.10.1-alpha
+	 * @since 4.11.0-alpha
 	 *
 	 * @return void
 	 */

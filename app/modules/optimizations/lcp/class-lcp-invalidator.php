@@ -17,7 +17,7 @@ class LCP_Invalidator {
 	/**
 	 * Post types whose saves can restyle the LCP image on every cornerstone page.
 	 *
-	 * @deprecated 4.10.1-alpha Use Environment_Change_Detector::is_site_style_save().
+	 * @deprecated 4.11.0-alpha Use Environment_Change_Detector::is_site_style_save().
 	 */
 	const STYLE_POST_TYPES = array( 'wp_template', 'wp_template_part', 'wp_global_styles', 'custom_css' );
 
