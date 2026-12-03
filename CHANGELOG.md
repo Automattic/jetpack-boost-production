@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Cloud CSS: Regenerate after saving Global Styles, Additional CSS, templates or template parts.
+- Concatenate: Avoid repeated database writes when combining unchanged CSS and JavaScript files.
 - Connection: Keep the site's https URLs when they are reported to WordPress.com during command-line cron or WP-CLI runs.
 - Connection: Say a firewall or security plugin may be blocking the connect request when it answers with its own page, instead of suggesting to deactivate plugins.
 - Critical CSS: Apply Critical CSS to tag archives, and give custom taxonomy archives, such as product categories, their own Critical CSS instead of the post type archive's.
