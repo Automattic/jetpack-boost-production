@@ -19,6 +19,8 @@ This is an alpha version! The changes listed here are not final.
 - Critical CSS: Apply Critical CSS to tag archives, and give custom taxonomy archives, such as product categories, their own Critical CSS instead of the post type archive's.
 - Critical CSS: Suggest regenerating when Global Styles are created with styles already in them, for example by an import.
 - Dashboard: Fix the page scrollbar being hidden under the browser's scrollbar when the admin menu is taller than the window.
+- Getting Started: Line up the last feature row's name with its values in the pricing table.
+- My Jetpack: Keep the purchase buttons in line on the Boost upgrade page when prices cannot be loaded.
 - Page Cache: Rebuild the cache when a template, template part, or Global Styles post is permanently deleted.
 - Page Cache: Stop rebuilding the whole cache the first time the block editor opens for a theme.
 - Safe Mode: Check again whether the site still needs Safe Mode when an admin reopens it from the admin bar, and don't treat a later Safe Mode as already confirmed after an earlier one ended.
