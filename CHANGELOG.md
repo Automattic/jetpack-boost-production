@@ -13,6 +13,7 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Tell administrators when the connection owner is no longer an administrator, and let them take over the connection where the site allows it.
 
 ### Changed
+- Connection: Offer to transfer ownership when deleting the connection owner from the Users screen.
 - Update package dependencies.
 
 ### Fixed
