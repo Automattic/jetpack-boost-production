@@ -26,6 +26,7 @@ This is an alpha version! The changes listed here are not final.
 - Dashboard: Fix the page scrollbar being hidden under the browser's scrollbar when the admin menu is taller than the window.
 - Getting Started: Line up the last feature row's name with its values in the pricing table.
 - My Jetpack: Give each purchase page a heading for screen readers.
+- My Jetpack: Give the connection screen a heading for screen readers.
 - My Jetpack: Keep the purchase buttons in line on the Boost upgrade page when prices cannot be loaded.
 - Page Cache: Rebuild the cache when a template, template part, or Global Styles post is permanently deleted.
 - Page Cache: Stop rebuilding the whole cache the first time the block editor opens for a theme.
