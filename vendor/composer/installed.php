@@ -1,8 +1,8 @@
 <?php return array(
     'root' => array(
         'name' => 'automattic/jetpack-boost',
-        'pretty_version' => '4.10.0-beta',
-        'version' => '4.10.0.0-beta',
+        'pretty_version' => '4.10.0',
+        'version' => '4.10.0.0',
         'reference' => null,
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
@@ -56,8 +56,8 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-boost' => array(
-            'pretty_version' => '4.10.0-beta',
-            'version' => '4.10.0.0-beta',
+            'pretty_version' => '4.10.0',
+            'version' => '4.10.0.0',
             'reference' => null,
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
@@ -200,9 +200,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-my-jetpack' => array(
-            'pretty_version' => 'v6.20.1',
-            'version' => '6.20.1.0',
-            'reference' => 'bb6d7eddfa1790fdc4ae58cb5f4cb9145ac1c775',
+            'pretty_version' => 'v6.20.1.1',
+            'version' => '6.20.1.1',
+            'reference' => '6b028e1d803bafc78421335e432bcb9a71ce19a1',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-my-jetpack',
             'aliases' => array(),
