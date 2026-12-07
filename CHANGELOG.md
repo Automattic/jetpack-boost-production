@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Connection: Offer to transfer ownership when deleting the connection owner from the Users screen.
+- My Jetpack: When deactivating features in bulk, name the plugins that were deactivated with them.
 - Update package dependencies.
 
 ### Fixed
