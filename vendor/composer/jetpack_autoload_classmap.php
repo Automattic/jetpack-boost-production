@@ -1938,6 +1938,14 @@ return array(
 		'version' => '4.11.0.0-alpha',
 		'path'    => $baseDir . '/tests/php/modules/optimizations/page-cache/Filesystem_Utils_Test.php'
 	),
+	'Automattic\\Jetpack_Boost\\Tests\\Modules\\Optimizations\\Page_Cache\\Page_Cache_Permissions_Test' => array(
+		'version' => '4.11.0.0-alpha',
+		'path'    => $baseDir . '/tests/php/modules/optimizations/page-cache/Page_Cache_Permissions_Test.php'
+	),
+	'Automattic\\Jetpack_Boost\\Tests\\Modules\\Optimizations\\Page_Cache\\Page_Cache_Setup_Test' => array(
+		'version' => '4.11.0.0-alpha',
+		'path'    => $baseDir . '/tests/php/modules/optimizations/page-cache/Page_Cache_Setup_Test.php'
+	),
 	'Automattic\\Jetpack_Boost\\Tests\\Modules\\Optimizations\\Page_Cache\\Path_Actions_Test' => array(
 		'version' => '4.11.0.0-alpha',
 		'path'    => $baseDir . '/tests/php/modules/optimizations/page-cache/Path_Actions_Test.php'
@@ -2081,6 +2089,10 @@ return array(
 	'Version_Selector' => array(
 		'version' => '6.0.4',
 		'path'    => $vendorDir . '/automattic/jetpack-autoloader/src/class-version-selector.php'
+	),
+	'WP_Error' => array(
+		'version' => '4.11.0.0-alpha',
+		'path'    => $baseDir . '/tests/php/mocks/class-wp-error.php'
 	),
 	'WP_Speculation_Rules' => array(
 		'version' => '4.11.0.0-alpha',
