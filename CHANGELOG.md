@@ -18,6 +18,7 @@ This is an alpha version! The changes listed here are not final.
 - Update package dependencies.
 
 ### Fixed
+- Activity Log: Fix a loop that could flood the database with writes when the Activity Log is first switched on.
 - Cloud CSS: Regenerate after saving Global Styles, Additional CSS, templates or template parts.
 - Connection: Keep the site's https URLs when they are reported to WordPress.com during command-line cron or WP-CLI runs.
 - Connection: Say a firewall or security plugin may be blocking the connect request when it answers with its own page, instead of suggesting to deactivate plugins.
