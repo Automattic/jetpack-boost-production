@@ -81,7 +81,7 @@ class Environment_Change_Detector {
 	/**
 	 * Treat trashing or unpublishing a template as a reset: core only renders published ones.
 	 *
-	 * @since 4.11.0-alpha
+	 * @since 5.0.0-alpha
 	 * @param string   $new_status The post's new status.
 	 * @param string   $old_status The post's previous status.
 	 * @param \WP_Post $post       The post.
@@ -95,7 +95,7 @@ class Environment_Change_Detector {
 	/**
 	 * Whether a status change takes a published template or template part off the site.
 	 *
-	 * @since 4.11.0-alpha
+	 * @since 5.0.0-alpha
 	 * @param string   $new_status The post's new status.
 	 * @param string   $old_status The post's previous status.
 	 * @param \WP_Post $post       The post.
@@ -108,7 +108,7 @@ class Environment_Change_Detector {
 	/**
 	 * Whether a save restyles every page: a published template, Global Styles or Additional CSS.
 	 *
-	 * @since 4.11.0-alpha
+	 * @since 5.0.0-alpha
 	 * @param \WP_Post $post   The saved post.
 	 * @param bool     $update Whether this is an existing post being updated.
 	 * @return bool

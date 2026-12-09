@@ -204,7 +204,7 @@ class Cloud_CSS implements Feature, Has_Activate, Has_Always_Available_Endpoints
 	/**
 	 * Schedule a regeneration of every provider after a template or site-wide style is saved.
 	 *
-	 * @since 4.11.0-alpha
+	 * @since 5.0.0-alpha
 	 *
 	 * @param int      $post_id The ID of the saved post.
 	 * @param \WP_Post $post    The saved post.
@@ -222,7 +222,7 @@ class Cloud_CSS implements Feature, Has_Activate, Has_Always_Available_Endpoints
 	/**
 	 * Treat a template reset as a save, as Environment_Change_Detector::handle_template_reset() does.
 	 *
-	 * @since 4.11.0-alpha
+	 * @since 5.0.0-alpha
 	 * @param int           $post_id The deleted post's ID.
 	 * @param \WP_Post|null $post    The deleted post.
 	 * @return void
@@ -236,7 +236,7 @@ class Cloud_CSS implements Feature, Has_Activate, Has_Always_Available_Endpoints
 	/**
 	 * Treat trashing or unpublishing a template as a reset, as Environment_Change_Detector::handle_template_unpublish() does.
 	 *
-	 * @since 4.11.0-alpha
+	 * @since 5.0.0-alpha
 	 * @param string   $new_status The post's new status.
 	 * @param string   $old_status The post's previous status.
 	 * @param \WP_Post $post       The post.
@@ -262,7 +262,7 @@ class Cloud_CSS implements Feature, Has_Activate, Has_Always_Available_Endpoints
 	/**
 	 * Regenerate every provider, serving the current Cloud CSS until the new one arrives.
 	 *
-	 * @since 4.11.0-alpha
+	 * @since 5.0.0-alpha
 	 *
 	 * @return void
 	 */

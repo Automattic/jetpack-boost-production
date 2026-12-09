@@ -17,7 +17,7 @@ class LCP_Invalidator {
 	/**
 	 * Post types whose saves can restyle the LCP image on every cornerstone page.
 	 *
-	 * @deprecated 4.11.0-alpha Use Environment_Change_Detector::is_site_style_save().
+	 * @deprecated 5.0.0-alpha Use Environment_Change_Detector::is_site_style_save().
 	 */
 	const STYLE_POST_TYPES = array( 'wp_template', 'wp_template_part', 'wp_global_styles', 'custom_css' );
 
@@ -113,7 +113,7 @@ class LCP_Invalidator {
 	/**
 	 * Treat a template reset as a save, as Environment_Change_Detector::handle_template_reset() does.
 	 *
-	 * @since 4.11.0-alpha
+	 * @since 5.0.0-alpha
 	 * @param int           $post_id The deleted post's ID.
 	 * @param \WP_Post|null $post    The deleted post.
 	 * @return void
@@ -127,7 +127,7 @@ class LCP_Invalidator {
 	/**
 	 * Treat trashing or unpublishing a template as a reset, as Environment_Change_Detector::handle_template_unpublish() does.
 	 *
-	 * @since 4.11.0-alpha
+	 * @since 5.0.0-alpha
 	 * @param string   $new_status The post's new status.
 	 * @param string   $old_status The post's previous status.
 	 * @param \WP_Post $post       The post.

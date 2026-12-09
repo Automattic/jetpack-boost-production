@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [4.11.0-alpha] - unreleased
+## [5.0.0-alpha] - unreleased
 
 This is an alpha version! The changes listed here are not final.
 
@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Connection: Offer to transfer ownership when deleting the connection owner from the Users screen.
+- General: Update minimum WordPress version to 7.1, tested up to 7.2.
 - My Jetpack: When deactivating features in bulk, name the plugins that were deactivated with them.
 - Update package dependencies.
 
@@ -1221,7 +1222,7 @@ This is an alpha version! The changes listed here are not final.
 
 - First public alpha release
 
-[4.11.0-alpha]: https://github.com/Automattic/jetpack-boost-production/compare/4.10.0...4.11.0-alpha
+[5.0.0-alpha]: https://github.com/Automattic/jetpack-boost-production/compare/4.10.0...5.0.0-alpha
 [4.10.0]: https://github.com/Automattic/jetpack-boost-production/compare/4.10.0-beta...4.10.0
 [4.9.0]: https://github.com/Automattic/jetpack-boost-production/compare/4.8.2...4.9.0
 [4.8.2]: https://github.com/Automattic/jetpack-boost-production/compare/4.8.1...4.8.2
