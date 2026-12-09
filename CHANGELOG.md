@@ -34,6 +34,7 @@ This is an alpha version! The changes listed here are not final.
 - Page Cache: Stop rebuilding the whole cache the first time the block editor opens for a theme.
 - Regenerate Cloud CSS, suggest regenerating Critical CSS, and re-analyze cornerstone pages' LCP images after a template or template part is moved to the trash or unpublished.
 - Regenerate Cloud CSS, suggest regenerating Critical CSS, and re-analyze cornerstone pages' LCP images after resetting a template or template part.
+- Restore paid features sooner after failed plan checks and preserve settings for unavailable modules when you save other changes.
 - Safe Mode: Check again whether the site still needs Safe Mode when an admin reopens it from the admin bar, and don't treat a later Safe Mode as already confirmed after an earlier one ended.
 - Safe Mode: Don't end Safe Mode during a WP-CLI run that can't tell the site's address, on sites that build their address from the requested host name.
 
