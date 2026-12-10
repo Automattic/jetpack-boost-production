@@ -33,6 +33,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Keep the purchase buttons in line on the Boost upgrade page when prices cannot be loaded.
 - Optimize LCP Images: Show a clearer message when Boost cannot load a page.
 - Page Cache: Clear cached pages after each Boost update so the updated plugin rebuilds them.
+- Page Cache: Keep separate cached copies of a page for HTTP and HTTPS visits.
 - Page Cache: Only cache pages requested on the site's own domain. Sites served on other domains, or behind a proxy that changes the host name, need the `jetpack_boost_cache_allowed_hosts` filter to keep caching them.
 - Page Cache: Rebuild the cache when a template, template part, or Global Styles post is permanently deleted.
 - Page Cache: Stop rebuilding the whole cache the first time the block editor opens for a theme.
