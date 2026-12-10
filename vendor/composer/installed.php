@@ -227,9 +227,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-plugin-deactivation' => array(
-            'pretty_version' => '0.4.6-alpha.1796246503',
-            'version' => '0.4.6.0-alpha1796246503',
-            'reference' => 'b603189933e3e5aba112b87a0de45e013c24781b',
+            'pretty_version' => '0.4.6',
+            'version' => '0.4.6.0',
+            'reference' => '089ca53839e47afe97dc7b3135f679d051c3f9eb',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-plugin-deactivation',
             'aliases' => array(),
