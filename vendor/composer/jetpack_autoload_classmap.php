@@ -1662,6 +1662,10 @@ return array(
 		'version' => '5.0.0.0-alpha',
 		'path'    => $baseDir . '/app/modules/optimizations/page-cache/pre-wordpress/storage/class-file-storage.php'
 	),
+	'Automattic\\Jetpack_Boost\\Modules\\Optimizations\\Page_Cache\\Pre_WordPress\\Storage\\Home_Storage' => array(
+		'version' => '5.0.0.0-alpha',
+		'path'    => $baseDir . '/app/modules/optimizations/page-cache/pre-wordpress/storage/class-home-storage.php'
+	),
 	'Automattic\\Jetpack_Boost\\Modules\\Optimizations\\Page_Cache\\Pre_WordPress\\Storage\\Storage' => array(
 		'version' => '5.0.0.0-alpha',
 		'path'    => $baseDir . '/app/modules/optimizations/page-cache/pre-wordpress/storage/interface-storage.php'

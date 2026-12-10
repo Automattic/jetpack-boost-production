@@ -417,6 +417,7 @@ return array(
     'Automattic\\Jetpack_Boost\\Modules\\Optimizations\\Page_Cache\\Pre_WordPress\\Path_Actions\\Simple_Delete' => $baseDir . '/app/modules/optimizations/page-cache/pre-wordpress/path-actions/class-simple-delete.php',
     'Automattic\\Jetpack_Boost\\Modules\\Optimizations\\Page_Cache\\Pre_WordPress\\Request' => $baseDir . '/app/modules/optimizations/page-cache/pre-wordpress/class-request.php',
     'Automattic\\Jetpack_Boost\\Modules\\Optimizations\\Page_Cache\\Pre_WordPress\\Storage\\File_Storage' => $baseDir . '/app/modules/optimizations/page-cache/pre-wordpress/storage/class-file-storage.php',
+    'Automattic\\Jetpack_Boost\\Modules\\Optimizations\\Page_Cache\\Pre_WordPress\\Storage\\Home_Storage' => $baseDir . '/app/modules/optimizations/page-cache/pre-wordpress/storage/class-home-storage.php',
     'Automattic\\Jetpack_Boost\\Modules\\Optimizations\\Page_Cache\\Pre_WordPress\\Storage\\Storage' => $baseDir . '/app/modules/optimizations/page-cache/pre-wordpress/storage/interface-storage.php',
     'Automattic\\Jetpack_Boost\\Modules\\Optimizations\\Render_Blocking_JS\\Render_Blocking_JS' => $baseDir . '/app/modules/optimizations/render-blocking-js/class-render-blocking-js.php',
     'Automattic\\Jetpack_Boost\\Modules\\Optimizations\\Speculation_Rules\\Speculation_Rules' => $baseDir . '/app/modules/optimizations/speculation-rules/class-speculation-rules.php',
