@@ -383,6 +383,7 @@ class ComposerStaticInitb1e77e6231d50e7663f84529b6a3dfda_jetpack_boostⓥ5_0_0_a
         'Automattic\\Jetpack_Boost\\Lib\\Critical_CSS\\Source_Providers\\Source_Providers' => __DIR__ . '/../..' . '/app/lib/critical-css/source-providers/class-source-providers.php',
         'Automattic\\Jetpack_Boost\\Lib\\Debug' => __DIR__ . '/../..' . '/app/lib/class-debug.php',
         'Automattic\\Jetpack_Boost\\Lib\\Environment_Change_Detector' => __DIR__ . '/../..' . '/app/lib/class-environment-change-detector.php',
+        'Automattic\\Jetpack_Boost\\Lib\\Js_Minifier' => __DIR__ . '/../..' . '/app/lib/class-js-minifier.php',
         'Automattic\\Jetpack_Boost\\Lib\\Js_Structure_Scanner' => __DIR__ . '/../..' . '/app/lib/class-js-structure-scanner.php',
         'Automattic\\Jetpack_Boost\\Lib\\Minify' => __DIR__ . '/../..' . '/app/lib/class-minify.php',
         'Automattic\\Jetpack_Boost\\Lib\\Minify\\Cleanup_Stored_Paths' => __DIR__ . '/../..' . '/app/lib/minify/class-cleanup-stored-paths.php',

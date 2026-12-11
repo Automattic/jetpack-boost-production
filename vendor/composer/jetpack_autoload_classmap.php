@@ -1390,6 +1390,10 @@ return array(
 		'version' => '5.0.0.0-alpha',
 		'path'    => $baseDir . '/app/lib/class-environment-change-detector.php'
 	),
+	'Automattic\\Jetpack_Boost\\Lib\\Js_Minifier' => array(
+		'version' => '5.0.0.0-alpha',
+		'path'    => $baseDir . '/app/lib/class-js-minifier.php'
+	),
 	'Automattic\\Jetpack_Boost\\Lib\\Js_Structure_Scanner' => array(
 		'version' => '5.0.0.0-alpha',
 		'path'    => $baseDir . '/app/lib/class-js-structure-scanner.php'
