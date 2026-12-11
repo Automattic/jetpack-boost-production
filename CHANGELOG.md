@@ -22,6 +22,7 @@ This is an alpha version! The changes listed here are not final.
 ### Fixed
 - Activity Log: Fix a loop that could flood the database with writes when the Activity Log is first switched on.
 - Activity Log: On the free plan, explain why search, filters and the date picker are locked.
+- Admin shell: Keep Boost from changing another dashboard's URL while it's hidden.
 - Cloud CSS: Regenerate after saving Global Styles, Additional CSS, templates or template parts.
 - Concatenate JS: Fix script errors that could stop features from loading, such as the WooCommerce Checkout block.
 - Connection: Keep the site's https URLs when they are reported to WordPress.com during command-line cron or WP-CLI runs.
