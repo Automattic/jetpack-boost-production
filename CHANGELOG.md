@@ -31,6 +31,7 @@ This is an alpha version! The changes listed here are not final.
 - Critical CSS: Suggest regenerating when Global Styles are created with styles already in them, for example by an import.
 - Dashboard: Fix the page scrollbar being hidden under the browser's scrollbar when the admin menu is taller than the window.
 - Getting Started: Line up the last feature row's name with its values in the pricing table.
+- Getting Started: Show the plan buttons at the bottom of their pricing headers when prices cannot be loaded, as they are when prices load.
 - My Jetpack: Keep the purchase buttons in line on the Boost upgrade page when prices cannot be loaded.
 - Optimize LCP Images: Show a clearer message when Boost cannot load a page.
 - Page Cache: Clear cached pages after each Boost update so the updated plugin rebuilds them.
