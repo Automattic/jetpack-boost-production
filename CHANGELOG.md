@@ -24,6 +24,7 @@ This is an alpha version! The changes listed here are not final.
 - Activity Log: Fix an issue that could prevent deleting Boost or turn Activity Log back on during removal.
 - Activity Log: On the free plan, explain why search, filters and the date picker are locked.
 - Admin shell: Keep Boost from changing another dashboard's URL while it's hidden.
+- Admin shell: Wait for Boost to be back on screen before opening checkout from Getting Started or returning to Settings.
 - Cloud CSS: Regenerate after saving Global Styles, Additional CSS, templates or template parts.
 - Concatenate JS: Fix script errors that could stop features from loading, such as the WooCommerce Checkout block.
 - Connection: Keep the site's https URLs when they are reported to WordPress.com during command-line cron or WP-CLI runs.
