@@ -15,7 +15,7 @@
 	"require": {
 		"automattic/jetpack-activity-log": "^0.7.14-alpha",
 		"automattic/jetpack-admin-ui": "^0.18.1-alpha",
-		"automattic/jetpack-assets": "^5.0.25",
+		"automattic/jetpack-assets": "^5.0.26-alpha",
 		"automattic/jetpack-autoloader": "^6.0.4",
 		"automattic/jetpack-boost-core": "^0.5.2",
 		"automattic/jetpack-boost-speed-score": "^0.7.0",
@@ -31,7 +31,7 @@
 		"automattic/jetpack-status": "^7.1.4-alpha",
 		"automattic/jetpack-sync": "^5.9.0-alpha",
 		"automattic/jetpack-wp-abilities": "^0.3.2",
-		"automattic/jetpack-wp-build-polyfills": "^0.8.3",
+		"automattic/jetpack-wp-build-polyfills": "^0.8.4-alpha",
 		"automattic/jetpack-wp-js-data-sync": "^0.7.3",
 		"ext-json": "*",
 		"matthiasmullie/minify": "^1.3"

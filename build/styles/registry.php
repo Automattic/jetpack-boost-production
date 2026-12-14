@@ -6,6 +6,10 @@
  * @package jetpack_boost
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
 
 );

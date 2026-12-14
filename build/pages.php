@@ -6,6 +6,10 @@
  * @package jetpack_boost
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 foreach ( [
 	__DIR__ . '/pages/jetpack-boost-dashboard/page.php',
 	__DIR__ . '/pages/jetpack-boost-dashboard/page-wp-admin.php',
