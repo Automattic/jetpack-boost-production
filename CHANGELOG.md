@@ -20,13 +20,10 @@ This is an alpha version! The changes listed here are not final.
 - Update package dependencies.
 
 ### Fixed
-- Activity Log: Fix a loop that could flood the database with writes when the Activity Log is first switched on.
-- Activity Log: Fix an issue that could prevent deleting Boost or turn Activity Log back on during removal.
 - Activity Log: On the free plan, explain why search, filters and the date picker are locked.
 - Admin shell: Keep Boost from changing another dashboard's URL while it's hidden.
 - Admin shell: Wait for Boost to be back on screen before opening checkout from Getting Started or returning to Settings.
 - Cloud CSS: Regenerate after saving Global Styles, Additional CSS, templates or template parts.
-- Concatenate JS: Fix script errors that could stop features from loading, such as the WooCommerce Checkout block.
 - Connection: Keep the site's https URLs when they are reported to WordPress.com during command-line cron or WP-CLI runs.
 - Connection: Say a firewall or security plugin may be blocking the connect request when it answers with its own page, instead of suggesting to deactivate plugins.
 - Critical CSS: Apply Critical CSS to tag archives, and give custom taxonomy archives, such as product categories, their own Critical CSS instead of the post type archive's.
@@ -41,7 +38,6 @@ This is an alpha version! The changes listed here are not final.
 - Optimize LCP Images: Show a clearer message when Boost cannot load a page.
 - Page Cache: Clear cached pages after each Boost update so the updated plugin rebuilds them.
 - Page Cache: Clear cached pages when content changes from WP-CLI or a system cron job.
-- Page Cache: Improve how debug log files are written.
 - Page Cache: Keep separate cached copies of a page for HTTP and HTTPS visits.
 - Page Cache: Only cache pages requested on the site's own domain. Sites served on other domains, or behind a proxy that changes the host name, need the `jetpack_boost_cache_allowed_hosts` filter to keep caching them.
 - Page Cache: Rebuild the cache when a template, template part, or Global Styles post is permanently deleted.
@@ -51,6 +47,16 @@ This is an alpha version! The changes listed here are not final.
 - Restore paid features sooner after failed plan checks and preserve settings for unavailable modules when you save other changes.
 - Safe Mode: Check again whether the site still needs Safe Mode when an admin reopens it from the admin bar, and don't treat a later Safe Mode as already confirmed after an earlier one ended.
 - Safe Mode: Don't end Safe Mode during a WP-CLI run that can't tell the site's address, on sites that build their address from the requested host name.
+
+## [4.10.1] - 2026-12-15
+### Security
+- Concatenate JS/CSS: Fix combined CSS and JavaScript files failing to load on some servers after the check for how to serve them passed by mistake.
+- Page Cache: Improve how debug log files are written. [#56186]
+
+### Fixed
+- Activity Log: Fix a loop that could flood the database with writes when the Activity Log is first switched on. [#54756]
+- Activity Log: Fix an issue that could prevent deleting Boost or turn Activity Log back on during removal. [#56156]
+- Concatenate JS: Fix script errors that could stop features from loading, such as the WooCommerce Checkout block. [#55999]
 
 ## [4.10.0] - 2026-12-07
 ### Security
@@ -1233,7 +1239,8 @@ This is an alpha version! The changes listed here are not final.
 
 - First public alpha release
 
-[5.0.0-alpha]: https://github.com/Automattic/jetpack-boost-production/compare/4.10.0...5.0.0-alpha
+[5.0.0-alpha]: https://github.com/Automattic/jetpack-boost-production/compare/4.10.1...5.0.0-alpha
+[4.10.1]: https://github.com/Automattic/jetpack-boost-production/compare/4.10.0...4.10.1
 [4.10.0]: https://github.com/Automattic/jetpack-boost-production/compare/4.10.0-beta...4.10.0
 [4.9.0]: https://github.com/Automattic/jetpack-boost-production/compare/4.8.2...4.9.0
 [4.8.2]: https://github.com/Automattic/jetpack-boost-production/compare/4.8.1...4.8.2
