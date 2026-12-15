@@ -35,6 +35,7 @@ This is an alpha version! The changes listed here are not final.
 - Fix lost Critical CSS and LCP results after regeneration on sites with a persistent object cache.
 - Getting Started: Line up the last feature row's name with its values in the pricing table.
 - Getting Started: Show the plan buttons at the bottom of their pricing headers when prices cannot be loaded, as they are when prices load.
+- My Jetpack: Keep the "Popular upgrade" label white when other styles change paragraph colors.
 - My Jetpack: Keep the purchase buttons in line on the Boost upgrade page when prices cannot be loaded.
 - Optimize LCP Images: Show a clearer message when Boost cannot load a page.
 - Page Cache: Clear cached pages after each Boost update so the updated plugin rebuilds them.
