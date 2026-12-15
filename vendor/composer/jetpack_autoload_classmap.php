@@ -1950,6 +1950,10 @@ return array(
 		'version' => '5.0.0.0-alpha',
 		'path'    => $baseDir . '/tests/php/modules/optimizations/page-cache/Filesystem_Utils_Test.php'
 	),
+	'Automattic\\Jetpack_Boost\\Tests\\Modules\\Optimizations\\Page_Cache\\Logger_Test' => array(
+		'version' => '5.0.0.0-alpha',
+		'path'    => $baseDir . '/tests/php/modules/optimizations/page-cache/Logger_Test.php'
+	),
 	'Automattic\\Jetpack_Boost\\Tests\\Modules\\Optimizations\\Page_Cache\\Page_Cache_Permissions_Test' => array(
 		'version' => '5.0.0.0-alpha',
 		'path'    => $baseDir . '/tests/php/modules/optimizations/page-cache/Page_Cache_Permissions_Test.php'
