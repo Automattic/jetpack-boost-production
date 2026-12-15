@@ -32,6 +32,7 @@ This is an alpha version! The changes listed here are not final.
 - Critical CSS: Speed up local generation for deeply nested stylesheets with cascade layers.
 - Critical CSS: Suggest regenerating when Global Styles are created with styles already in them, for example by an import.
 - Dashboard: Fix the page scrollbar being hidden under the browser's scrollbar when the admin menu is taller than the window.
+- Fix lost Critical CSS and LCP results after regeneration on sites with a persistent object cache.
 - Getting Started: Line up the last feature row's name with its values in the pricing table.
 - Getting Started: Show the plan buttons at the bottom of their pricing headers when prices cannot be loaded, as they are when prices load.
 - My Jetpack: Keep the purchase buttons in line on the Boost upgrade page when prices cannot be loaded.
