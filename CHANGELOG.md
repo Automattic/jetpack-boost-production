@@ -16,6 +16,7 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Let any connected administrator transfer connection ownership, not only the current owner.
 - Connection: Offer to transfer ownership when deleting the connection owner from the Users screen.
 - General: Update minimum WordPress version to 7.1, tested up to 7.2.
+- My Jetpack: Compare free and paid Social features alongside Jetpack Pro when available.
 - My Jetpack: When deactivating features in bulk, name the plugins that were deactivated with them.
 - Update package dependencies.
 
