@@ -51,6 +51,7 @@ This is an alpha version! The changes listed here are not final.
 - Page Cache: Only cache pages requested on the site's own domain. Sites served on other domains, or behind a proxy that changes the host name, need the `jetpack_boost_cache_allowed_hosts` filter to keep caching them.
 - Page Cache: Rebuild the cache when a template, template part, or Global Styles post is permanently deleted.
 - Page Cache: Stop rebuilding the whole cache the first time the block editor opens for a theme.
+- Pricing: Fix discounts that appeared one percentage point too low and show the correct introductory offer period.
 - Regenerate Cloud CSS, suggest regenerating Critical CSS, and re-analyze cornerstone pages' LCP images after a template or template part is moved to the trash or unpublished.
 - Regenerate Cloud CSS, suggest regenerating Critical CSS, and re-analyze cornerstone pages' LCP images after resetting a template or template part.
 - Restore paid features sooner after failed plan checks and preserve settings for unavailable modules when you save other changes.
