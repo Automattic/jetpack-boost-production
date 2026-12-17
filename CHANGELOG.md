@@ -26,6 +26,7 @@ This is an alpha version! The changes listed here are not final.
 - Admin shell: Keep Boost from changing another dashboard's URL while it's hidden.
 - Admin shell: Wait for Boost to be back on screen before opening checkout from Getting Started or returning to Settings.
 - Cloud CSS: Regenerate after saving Global Styles, Additional CSS, templates or template parts.
+- Connection: Improve the security of requests to WordPress.com.
 - Connection: Keep the site's https URLs when they are reported to WordPress.com during command-line cron or WP-CLI runs.
 - Connection: Say a firewall or security plugin may be blocking the connect request when it answers with its own page, instead of suggesting to deactivate plugins.
 - Critical CSS: Apply Critical CSS to tag archives, and give custom taxonomy archives, such as product categories, their own Critical CSS instead of the post type archive's.
