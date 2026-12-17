@@ -42,6 +42,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Keep the purchase buttons in line on the Boost upgrade page when prices cannot be loaded.
 - My Jetpack: Show an error with a Reload button when the Overview can't load the site's features.
 - Optimize LCP Images: Fix the grammar of the status messages that refer to your Cornerstone Pages.
+- Optimize LCP Images: Let you run the optimization again when an earlier one never finished.
 - Optimize LCP Images: Show a clearer message when Boost cannot load a page.
 - Page Cache: Clear cached pages after each Boost update so the updated plugin rebuilds them.
 - Page Cache: Clear cached pages when content changes from WP-CLI or a system cron job.

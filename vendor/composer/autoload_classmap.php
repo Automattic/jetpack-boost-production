@@ -311,6 +311,7 @@ return array(
     'Automattic\\Jetpack_Boost\\Data_Sync\\Cornerstone_Pages_Entry' => $baseDir . '/app/data-sync/class-cornerstone-pages-entry.php',
     'Automattic\\Jetpack_Boost\\Data_Sync\\Critical_CSS_Meta_Entry' => $baseDir . '/app/data-sync/class-critical-css-meta-entry.php',
     'Automattic\\Jetpack_Boost\\Data_Sync\\Getting_Started_Entry' => $baseDir . '/app/data-sync/class-getting-started-entry.php',
+    'Automattic\\Jetpack_Boost\\Data_Sync\\LCP_State_Entry' => $baseDir . '/app/data-sync/class-lcp-state-entry.php',
     'Automattic\\Jetpack_Boost\\Data_Sync\\Mergeable_Array_Entry' => $baseDir . '/app/data-sync/class-mergeable-array-entry.php',
     'Automattic\\Jetpack_Boost\\Data_Sync\\Minify_Excludes_State_Entry' => $baseDir . '/app/data-sync/class-minify-excludes-state-entry.php',
     'Automattic\\Jetpack_Boost\\Data_Sync\\Modules_State_Entry' => $baseDir . '/app/data-sync/class-modules-state-entry.php',

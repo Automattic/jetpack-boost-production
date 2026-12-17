@@ -1238,6 +1238,10 @@ return array(
 		'version' => '5.0.0.0-alpha',
 		'path'    => $baseDir . '/app/data-sync/class-getting-started-entry.php'
 	),
+	'Automattic\\Jetpack_Boost\\Data_Sync\\LCP_State_Entry' => array(
+		'version' => '5.0.0.0-alpha',
+		'path'    => $baseDir . '/app/data-sync/class-lcp-state-entry.php'
+	),
 	'Automattic\\Jetpack_Boost\\Data_Sync\\Mergeable_Array_Entry' => array(
 		'version' => '5.0.0.0-alpha',
 		'path'    => $baseDir . '/app/data-sync/class-mergeable-array-entry.php'
