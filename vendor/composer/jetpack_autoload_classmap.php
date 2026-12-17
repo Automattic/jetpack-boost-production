@@ -39,19 +39,19 @@ return array(
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-activity-log/src/class-rest-controller.php'
 	),
 	'Automattic\\Jetpack\\Admin_UI\\Admin_Menu' => array(
-		'version' => '0.18.1.0',
+		'version' => '0.18.2.0-alpha1797500054',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-admin-ui/src/class-admin-menu.php'
 	),
 	'Automattic\\Jetpack\\Admin_UI\\Admin_Shell' => array(
-		'version' => '0.18.1.0',
+		'version' => '0.18.2.0-alpha1797500054',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-admin-ui/src/class-admin-shell.php'
 	),
 	'Automattic\\Jetpack\\Admin_UI\\Media_Library' => array(
-		'version' => '0.18.1.0',
+		'version' => '0.18.2.0-alpha1797500054',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-admin-ui/src/class-media-library.php'
 	),
 	'Automattic\\Jetpack\\Admin_UI\\Page_Handles' => array(
-		'version' => '0.18.1.0',
+		'version' => '0.18.2.0-alpha1797500054',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-admin-ui/src/class-page-handles.php'
 	),
 	'Automattic\\Jetpack\\Assets' => array(
@@ -1785,6 +1785,10 @@ return array(
 	'Automattic\\Jetpack_Boost\\Tests\\Lib\\Body_Close_Locator_Test' => array(
 		'version' => '5.0.0.0-alpha',
 		'path'    => $baseDir . '/tests/php/lib/Body_Close_Locator_Test.php'
+	),
+	'Automattic\\Jetpack_Boost\\Tests\\Lib\\Boost_Health_Test' => array(
+		'version' => '5.0.0.0-alpha',
+		'path'    => $baseDir . '/tests/php/lib/Boost_Health_Test.php'
 	),
 	'Automattic\\Jetpack_Boost\\Tests\\Lib\\CLI_Test' => array(
 		'version' => '5.0.0.0-alpha',

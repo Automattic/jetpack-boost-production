@@ -22,16 +22,16 @@
         'automattic/jetpack-activity-log' => array(
             'pretty_version' => '0.7.14',
             'version' => '0.7.14.0',
-            'reference' => '74a90c5e1cb9288495a02e1dafe04e88124246c0',
+            'reference' => '849a6da241ac64682f54154097a1a1f279677e4a',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-activity-log',
             'aliases' => array(),
             'dev_requirement' => false,
         ),
         'automattic/jetpack-admin-ui' => array(
-            'pretty_version' => '0.18.1',
-            'version' => '0.18.1.0',
-            'reference' => '360cda3ee1e1e18e10b77943a42e4996c018671b',
+            'pretty_version' => '0.18.2-alpha.1797500054',
+            'version' => '0.18.2.0-alpha1797500054',
+            'reference' => '901ea97844c229f2469e7bff670dbd6cd1c9ef2c',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-admin-ui',
             'aliases' => array(),
@@ -103,7 +103,7 @@
         'automattic/jetpack-connection' => array(
             'pretty_version' => '9.22.0',
             'version' => '9.22.0.0',
-            'reference' => '59c9a8b82ca9caa8d72ad67805ec4ff837ed2aed',
+            'reference' => '99554d6339b8f28f47a6b96a56e8c071cf24f4a5',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-connection',
             'aliases' => array(),
@@ -202,7 +202,7 @@
         'automattic/jetpack-my-jetpack' => array(
             'pretty_version' => '6.23.5-alpha.1797447852',
             'version' => '6.23.5.0-alpha1797447852',
-            'reference' => '6b015bf919956c301953e62b67f4663eef10316b',
+            'reference' => 'f8c065c47c104fc352a82e1cda8cbfe31b6c4e6c',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-my-jetpack',
             'aliases' => array(),
