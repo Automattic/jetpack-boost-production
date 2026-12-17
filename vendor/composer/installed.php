@@ -1,8 +1,8 @@
 <?php return array(
     'root' => array(
         'name' => 'automattic/jetpack-boost',
-        'pretty_version' => '4.10.1',
-        'version' => '4.10.1.0',
+        'pretty_version' => '4.10.2',
+        'version' => '4.10.2.0',
         'reference' => null,
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
@@ -56,8 +56,8 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-boost' => array(
-            'pretty_version' => '4.10.1',
-            'version' => '4.10.1.0',
+            'pretty_version' => '4.10.2',
+            'version' => '4.10.2.0',
             'reference' => null,
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
@@ -209,9 +209,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-password-checker' => array(
-            'pretty_version' => 'v0.5.4',
-            'version' => '0.5.4.0',
-            'reference' => '9660340fc6ebdeee229690325b51009ec12f3ca7',
+            'pretty_version' => 'v0.5.5',
+            'version' => '0.5.5.0',
+            'reference' => '3e357d597d1dbba7a782ed8a7c868d2120c8dff9',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-password-checker',
             'aliases' => array(),
