@@ -24,20 +24,16 @@ This is an alpha version! The changes listed here are not final.
 ### Fixed
 - Activity Log: On the free plan, explain why search, filters and the date picker are locked.
 - Admin shell: Keep Boost from changing another dashboard's URL while it's hidden.
-- Admin shell: Open the Boost dashboard, not Getting Started, when you switch to Boost from another Jetpack dashboard after buying a plan that includes Boost.
 - Admin shell: Wait for Boost to be back on screen before opening checkout from Getting Started or returning to Settings.
 - Cloud CSS: Regenerate after saving Global Styles, Additional CSS, templates or template parts.
 - Connection: Keep the site's https URLs when they are reported to WordPress.com during command-line cron or WP-CLI runs.
 - Connection: Say a firewall or security plugin may be blocking the connect request when it answers with its own page, instead of suggesting to deactivate plugins.
 - Critical CSS: Apply Critical CSS to tag archives, and give custom taxonomy archives, such as product categories, their own Critical CSS instead of the post type archive's.
-- Critical CSS: Keep serving manual Critical CSS after a site's first upgrade from the free plan, until automatic Critical CSS is turned on, without offering an upgrade.
 - Critical CSS: Preserve mobile styles that use negated media queries.
 - Critical CSS: Preserve the page's stylesheet order to reduce layout shifts during loading.
 - Critical CSS: Speed up local generation for deeply nested stylesheets with cascade layers.
 - Critical CSS: Suggest regenerating when Global Styles are created with styles already in them, for example by an import.
 - Dashboard: Fix the page scrollbar being hidden under the browser's scrollbar when the admin menu is taller than the window.
-- Dashboard: Load the Boost page faster on plans that include priority support, by skipping the plan features lookup when the plan hasn't changed.
-- Fix an error that prevented deleting Jetpack Boost while WooCommerce was active.
 - Fix lost Critical CSS and LCP results after regeneration on sites with a persistent object cache.
 - Getting Started: Line up the last feature row's name with its values in the pricing table.
 - Getting Started: Show the plan buttons at the bottom of their pricing headers when prices cannot be loaded, as they are when prices load.
@@ -57,6 +53,13 @@ This is an alpha version! The changes listed here are not final.
 - Restore paid features sooner after failed plan checks and preserve settings for unavailable modules when you save other changes.
 - Safe Mode: Check again whether the site still needs Safe Mode when an admin reopens it from the admin bar, and don't treat a later Safe Mode as already confirmed after an earlier one ended.
 - Safe Mode: Don't end Safe Mode during a WP-CLI run that can't tell the site's address, on sites that build their address from the requested host name.
+
+## [4.10.2] - 2026-12-17
+### Fixed
+- Admin shell: Open the Boost dashboard, not Getting Started, when you switch to Boost from another Jetpack dashboard after buying a plan that includes Boost. [#56226]
+- Critical CSS: Keep serving manual Critical CSS after a site's first upgrade from the free plan, until automatic Critical CSS is turned on, without offering an upgrade. [#56226]
+- Dashboard: Load the Boost page faster on plans that include priority support, by skipping the plan features lookup when the plan hasn't changed. [#56226]
+- Fix an error that prevented deleting Jetpack Boost while WooCommerce was active. [#56211]
 
 ## [4.10.1] - 2026-12-15
 ### Security
@@ -1249,7 +1252,8 @@ This is an alpha version! The changes listed here are not final.
 
 - First public alpha release
 
-[5.0.0-alpha]: https://github.com/Automattic/jetpack-boost-production/compare/4.10.1...5.0.0-alpha
+[5.0.0-alpha]: https://github.com/Automattic/jetpack-boost-production/compare/4.10.2...5.0.0-alpha
+[4.10.2]: https://github.com/Automattic/jetpack-boost-production/compare/4.10.1...4.10.2
 [4.10.1]: https://github.com/Automattic/jetpack-boost-production/compare/4.10.0...4.10.1
 [4.10.0]: https://github.com/Automattic/jetpack-boost-production/compare/4.10.0-beta...4.10.0
 [4.9.0]: https://github.com/Automattic/jetpack-boost-production/compare/4.8.2...4.9.0
