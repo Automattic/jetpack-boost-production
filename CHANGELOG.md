@@ -47,7 +47,6 @@ This is an alpha version! The changes listed here are not final.
 - Optimize LCP Images: Show a clearer message when Boost cannot load a page.
 - Page Cache: Clear cached pages after each Boost update so the updated plugin rebuilds them.
 - Page Cache: Clear cached pages when content changes from WP-CLI or a system cron job.
-- Page Cache: Fix expired cache files piling up on some servers.
 - Page Cache: Keep separate cached copies of a page for HTTP and HTTPS visits.
 - Page Cache: Only cache pages requested on the site's own domain. Sites served on other domains, or behind a proxy that changes the host name, need the `jetpack_boost_cache_allowed_hosts` filter to keep caching them.
 - Page Cache: Rebuild the cache when a template, template part, or Global Styles post is permanently deleted.
@@ -58,6 +57,10 @@ This is an alpha version! The changes listed here are not final.
 - Restore paid features sooner after failed plan checks and preserve settings for unavailable modules when you save other changes.
 - Safe Mode: Check again whether the site still needs Safe Mode when an admin reopens it from the admin bar, and don't treat a later Safe Mode as already confirmed after an earlier one ended.
 - Safe Mode: Don't end Safe Mode during a WP-CLI run that can't tell the site's address, on sites that build their address from the requested host name.
+
+## [4.10.3] - 2026-12-18
+### Fixed
+- Page Cache: Fix expired cache files piling up on some servers. [#56340]
 
 ## [4.10.2] - 2026-12-17
 ### Fixed
@@ -1257,7 +1260,8 @@ This is an alpha version! The changes listed here are not final.
 
 - First public alpha release
 
-[5.0.0-alpha]: https://github.com/Automattic/jetpack-boost-production/compare/4.10.2...5.0.0-alpha
+[5.0.0-alpha]: https://github.com/Automattic/jetpack-boost-production/compare/4.10.3...5.0.0-alpha
+[4.10.3]: https://github.com/Automattic/jetpack-boost-production/compare/4.10.2...4.10.3
 [4.10.2]: https://github.com/Automattic/jetpack-boost-production/compare/4.10.1...4.10.2
 [4.10.1]: https://github.com/Automattic/jetpack-boost-production/compare/4.10.0...4.10.1
 [4.10.0]: https://github.com/Automattic/jetpack-boost-production/compare/4.10.0-beta...4.10.0
