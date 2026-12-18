@@ -13,7 +13,7 @@
 	"minimum-stability": "dev",
 	"prefer-stable": true,
 	"require": {
-		"automattic/jetpack-activity-log": "^0.7.15",
+		"automattic/jetpack-activity-log": "^0.7.16-alpha",
 		"automattic/jetpack-admin-ui": "^0.18.2",
 		"automattic/jetpack-assets": "^5.0.26",
 		"automattic/jetpack-autoloader": "^6.0.4",
@@ -21,7 +21,7 @@
 		"automattic/jetpack-boost-speed-score": "^0.7.0",
 		"automattic/jetpack-composer-plugin": "^5.0.1",
 		"automattic/jetpack-config": "^4.0.1",
-		"automattic/jetpack-connection": "^9.23.1",
+		"automattic/jetpack-connection": "^9.23.2",
 		"automattic/jetpack-device-detection": "^4.0.1",
 		"automattic/jetpack-image-cdn": "^0.8.7",
 		"automattic/jetpack-menu-badges": "^0.2.5",
