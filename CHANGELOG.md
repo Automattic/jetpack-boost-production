@@ -30,6 +30,7 @@ This is an alpha version! The changes listed here are not final.
 - Admin shell: Keep Boost from changing another dashboard's URL while it's hidden.
 - Admin shell: Wait for Boost to be back on screen before opening checkout from Getting Started or returning to Settings.
 - Cloud CSS: Regenerate after saving Global Styles, Additional CSS, templates or template parts.
+- Cloud CSS: Show a plain message instead of the raw connection error when a request to generate Critical CSS cannot be confirmed.
 - Cloud CSS and Optimize LCP Images: Keep the existing optimizations when a request to regenerate them fails, and retry failed Cloud CSS requests every hour.
 - Connection: Improve the security of requests to WordPress.com.
 - Connection: Keep the site's https URLs when they are reported to WordPress.com during command-line cron or WP-CLI runs.
