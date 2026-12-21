@@ -63,6 +63,7 @@ This is an alpha version! The changes listed here are not final.
 - Return to the Boost pricing page when leaving checkout without buying, once your WordPress.com account is connected.
 - Safe Mode: Check again whether the site still needs Safe Mode when an admin reopens it from the admin bar, and don't treat a later Safe Mode as already confirmed after an earlier one ended.
 - Safe Mode: Don't end Safe Mode during a WP-CLI run that can't tell the site's address, on sites that build their address from the requested host name.
+- Sync: Stop the plugin and theme file editors from emptying a file when WordPress reverts a rejected edit.
 
 ## [4.10.3] - 2026-12-18
 ### Fixed
