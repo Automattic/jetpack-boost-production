@@ -15,6 +15,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Admin menu: Draw the Jetpack menu icon as an outline on WordPress 7.2 and later, to match the new line icons, and center it vertically in the folded and mobile menus.
+- Connection: Explain in Site Health when WordPress.com gets an unexpected response from the site, instead of offering a reconnect that cannot fix it.
 - Connection: Let any connected administrator transfer connection ownership, not only the current owner.
 - Connection: Offer to transfer ownership when deleting the connection owner from the Users screen.
 - Connection: Show the site as disconnected on the Connectors card as soon as disconnecting it succeeds.
