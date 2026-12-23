@@ -39,6 +39,7 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Keep the site's https URLs when they are reported to WordPress.com during command-line cron or WP-CLI runs.
 - Connection: Say a firewall or security plugin may be blocking the connect request when it answers with its own page, instead of suggesting to deactivate plugins.
 - Critical CSS: Apply Critical CSS to tag archives, and give custom taxonomy archives, such as product categories, their own Critical CSS instead of the post type archive's.
+- Critical CSS: Explain the menu badge at the top of the page when Critical CSS needs regenerating, and clear it as soon as you regenerate.
 - Critical CSS: Preserve mobile styles that use negated media queries.
 - Critical CSS: Preserve the page's stylesheet order to reduce layout shifts during loading.
 - Critical CSS: Speed up local generation for deeply nested stylesheets with cascade layers.
