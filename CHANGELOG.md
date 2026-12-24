@@ -12,6 +12,7 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Connection: Tell administrators when the connection owner is no longer an administrator, and let them take over the connection where the site allows it.
 - Connection: Warn when the site cannot verify WordPress.com's SSL certificate, and stop recommending a reconnect that cannot fix a failed request.
+- Show available Jetpack AI requests in the Jetpack connection menu of the dashboard header, on sites that also run the Jetpack plugin.
 
 ### Changed
 - Admin menu: Draw the Jetpack menu icon as an outline on WordPress 7.2 and later, to match the new line icons, and center it vertically in the folded and mobile menus.
