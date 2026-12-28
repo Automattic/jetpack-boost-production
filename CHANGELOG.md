@@ -28,6 +28,9 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: When deactivating features in bulk, name the plugins that were deactivated with them.
 - Update package dependencies.
 
+### Removed
+- Remove obsolete guards and fallbacks.
+
 ### Fixed
 - Activity Log: On the free plan, explain why search, filters and the date picker are locked.
 - Admin shell: Keep Boost from changing another dashboard's URL while it's hidden.
