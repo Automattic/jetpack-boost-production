@@ -27,7 +27,7 @@
 		"automattic/jetpack-plugin-deactivation": "^0.4.8-alpha",
 		"automattic/jetpack-schema": "^0.3.3-alpha",
 		"automattic/jetpack-status": "^7.1.5",
-		"automattic/jetpack-sync": "^5.9.4",
+		"automattic/jetpack-sync": "^5.9.5-alpha",
 		"automattic/jetpack-wp-abilities": "^0.3.3",
 		"automattic/jetpack-wp-build-polyfills": "^0.8.6",
 		"automattic/jetpack-wp-js-data-sync": "^0.7.4-alpha",
