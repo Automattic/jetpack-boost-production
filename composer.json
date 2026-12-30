@@ -19,7 +19,7 @@
 		"automattic/jetpack-boost-speed-score": "^0.7.1",
 		"automattic/jetpack-composer-plugin": "^5.0.2",
 		"automattic/jetpack-config": "^4.0.2",
-		"automattic/jetpack-connection": "^9.25.0",
+		"automattic/jetpack-connection": "^9.25.1-alpha",
 		"automattic/jetpack-device-detection": "^4.0.2",
 		"automattic/jetpack-image-cdn": "^0.8.8",
 		"automattic/jetpack-menu-badges": "^0.2.6",
