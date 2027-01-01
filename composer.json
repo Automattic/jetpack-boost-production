@@ -11,7 +11,7 @@
 	],
 	"require": {
 		"ext-json": "*",
-		"automattic/jetpack-activity-log": "^0.7.18",
+		"automattic/jetpack-activity-log": "^0.7.19-alpha",
 		"automattic/jetpack-admin-ui": "^0.18.4",
 		"automattic/jetpack-assets": "^5.0.28",
 		"automattic/jetpack-autoloader": "^6.0.5",
@@ -29,7 +29,7 @@
 		"automattic/jetpack-status": "^7.1.5",
 		"automattic/jetpack-sync": "^5.9.5-alpha",
 		"automattic/jetpack-wp-abilities": "^0.3.3",
-		"automattic/jetpack-wp-build-polyfills": "^0.8.6",
+		"automattic/jetpack-wp-build-polyfills": "^0.8.7-alpha",
 		"automattic/jetpack-wp-js-data-sync": "^0.7.4-alpha",
 		"matthiasmullie/minify": "^1.3"
 	},
